@@ -1,0 +1,34 @@
+# Python 字节码缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 用户数据
+projects/
+images/
+last_project.json
+
+# 打包产物
+dist/
+build/
+*.spec
+
+# Python 包构建产物
+*.egg-info/
+*.egg
+
+# 类型检查/测试缓存
+.mypy_cache/
+.pytest_cache/
